@@ -1,0 +1,241 @@
+2023-09-12T22:07:15.1121091+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1248566+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1279450+03:00  [WRN] No store type was specified for the decimal property '"TotalPrice"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1312578+03:00  [WRN] No store type was specified for the decimal property '"OrderTotal"' on entity type '"Order"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1340042+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1372399+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1405850+03:00  [WRN] No store type was specified for the decimal property '"TotalPrice"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1437034+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"Product"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1466452+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"Product"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.1844959+03:00  [WRN] No store type was specified for the decimal property '"UserFund"' on entity type '"User"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:15.4654918+03:00  [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-12T22:07:16.5090812+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5132277+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5167968+03:00  [WRN] No store type was specified for the decimal property '"TotalPrice"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5202922+03:00  [WRN] No store type was specified for the decimal property '"OrderTotal"' on entity type '"Order"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5236081+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5275535+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5313080+03:00  [WRN] No store type was specified for the decimal property '"TotalPrice"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5352592+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"Product"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5392355+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"Product"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:16.5427668+03:00  [WRN] No store type was specified for the decimal property '"UserFund"' on entity type '"User"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-12T22:07:17.2857404+03:00  [INF] Executed DbCommand ("585"ms) [Parameters=[""], CommandType='Text', CommandTimeout='60']"
+""CREATE DATABASE [ApiProjectDB];" (0723d8ff)
+2023-09-12T22:07:17.4459097+03:00  [INF] Executed DbCommand ("144"ms) [Parameters=[""], CommandType='Text', CommandTimeout='60']"
+""IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [ApiProjectDB] SET READ_COMMITTED_SNAPSHOT ON;
+END;" (0723d8ff)
+2023-09-12T22:07:17.4965639+03:00  [INF] Executed DbCommand ("13"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2023-09-12T22:07:17.9776255+03:00  [INF] Executed DbCommand ("283"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE TABLE [__EFMigrationsHistory] (
+    [MigrationId] nvarchar(150) NOT NULL,
+    [ProductVersion] nvarchar(32) NOT NULL,
+    CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+);" (0723d8ff)
+2023-09-12T22:07:17.9865673+03:00  [INF] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2023-09-12T22:07:18.0956675+03:00  [INF] Executed DbCommand ("76"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2023-09-12T22:07:18.1241191+03:00  [INF] Executed DbCommand ("7"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];" (0723d8ff)
+2023-09-12T22:07:18.1886155+03:00  [INF] Applying migration '"20230912190659_initial"'. (0e2ac64d)
+2023-09-12T22:07:18.3599642+03:00  [INF] Executed DbCommand ("86"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE TABLE [Products] (
+    [ProductId] int NOT NULL IDENTITY,
+    [ProductName] nvarchar(max) NOT NULL,
+    [ProductManufacturer] nvarchar(max) NOT NULL,
+    [ProductPrice] decimal(18,2) NOT NULL,
+    [DiscountPercentage] decimal(18,2) NOT NULL,
+    [ProductQuantity] int NOT NULL,
+    [ProductExpDate] datetime NOT NULL,
+    [ProductImageUrl] nvarchar(max) NOT NULL,
+    [ProductStatus] nvarchar(max) NOT NULL,
+    [DeviceName] nvarchar(100) NOT NULL,
+    [CreatedDate] datetime NULL,
+    [UpdatedDate] datetime NULL,
+    CONSTRAINT [PK_Products] PRIMARY KEY ([ProductId])
+);" (0723d8ff)
+2023-09-12T22:07:18.3778790+03:00  [INF] Executed DbCommand ("15"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE TABLE [Users] (
+    [UserId] int NOT NULL IDENTITY,
+    [UserFirstName] nvarchar(max) NOT NULL,
+    [UserLastName] nvarchar(max) NOT NULL,
+    [UserPassword] nvarchar(50) NOT NULL,
+    [UserEmail] nvarchar(200) NOT NULL,
+    [UserPhone] nvarchar(max) NOT NULL,
+    [UserAddress] nvarchar(max) NOT NULL,
+    [UserFund] decimal(18,2) NOT NULL,
+    [UserType] nvarchar(max) NOT NULL,
+    [UserStatus] nvarchar(max) NOT NULL,
+    [DeviceName] nvarchar(100) NOT NULL,
+    [CreatedDate] datetime NULL,
+    [UpdatedDate] datetime NULL,
+    CONSTRAINT [PK_Users] PRIMARY KEY ([UserId])
+);" (0723d8ff)
+2023-09-12T22:07:18.3960949+03:00  [INF] Executed DbCommand ("16"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE TABLE [Carts] (
+    [CartId] int NOT NULL IDENTITY,
+    [UserId] int NOT NULL,
+    [ProductPrice] decimal(18,2) NOT NULL,
+    [DiscountPercentage] decimal(18,2) NOT NULL,
+    [ProductQuantity] int NOT NULL,
+    [TotalPrice] AS ([ProductPrice]-([ProductPrice]*([DiscountPercentage]/(100))))*[ProductQuantity],
+    [DeviceName] nvarchar(100) NOT NULL,
+    [CreatedDate] datetime NULL,
+    [UpdatedDate] datetime NULL,
+    CONSTRAINT [PK_Carts] PRIMARY KEY ([CartId]),
+    CONSTRAINT [FK_Carts_Users_UserId] FOREIGN KEY ([UserId]) REFERENCES [Users] ([UserId]) ON DELETE CASCADE
+);" (0723d8ff)
+2023-09-12T22:07:18.4329957+03:00  [INF] Executed DbCommand ("34"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE TABLE [Orders] (
+    [OrderId] int NOT NULL IDENTITY,
+    [UserId] int NOT NULL,
+    [OrderNo] UNIQUEIDENTIFIER NOT NULL,
+    [OrderTotal] decimal(18,2) NOT NULL,
+    [OrderStatus] nvarchar(max) NOT NULL,
+    [DeviceName] nvarchar(100) NOT NULL,
+    [CreatedDate] datetime NULL,
+    [UpdatedDate] datetime NULL,
+    CONSTRAINT [PK_Orders] PRIMARY KEY ([OrderId]),
+    CONSTRAINT [FK_Orders_Users_UserId] FOREIGN KEY ([UserId]) REFERENCES [Users] ([UserId])
+);" (0723d8ff)
+2023-09-12T22:07:18.4567094+03:00  [INF] Executed DbCommand ("21"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE TABLE [OrderItems] (
+    [OrderItemId] int NOT NULL IDENTITY,
+    [OrderId] int NOT NULL,
+    [ProductId] int NOT NULL,
+    [ProductPrice] decimal(18,2) NOT NULL,
+    [DiscountPercentage] decimal(18,2) NOT NULL,
+    [ProductQuantity] int NOT NULL,
+    [TotalPrice] AS ([ProductPrice]-([ProductPrice]*([DiscountPercentage]/(100))))*[ProductQuantity],
+    [DeviceName] nvarchar(100) NOT NULL,
+    [CreatedDate] datetime NULL,
+    [UpdatedDate] datetime NULL,
+    CONSTRAINT [PK_OrderItems] PRIMARY KEY ([OrderItemId]),
+    CONSTRAINT [FK_OrderItems_Orders_OrderId] FOREIGN KEY ([OrderId]) REFERENCES [Orders] ([OrderId]) ON DELETE CASCADE,
+    CONSTRAINT [FK_OrderItems_Products_ProductId] FOREIGN KEY ([ProductId]) REFERENCES [Products] ([ProductId]) ON DELETE CASCADE
+);" (0723d8ff)
+2023-09-12T22:07:18.4647206+03:00  [INF] Executed DbCommand ("6"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE INDEX [IX_Carts_UserId] ON [Carts] ([UserId]);" (0723d8ff)
+2023-09-12T22:07:18.4686431+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE INDEX [IX_OrderItems_OrderId] ON [OrderItems] ([OrderId]);" (0723d8ff)
+2023-09-12T22:07:18.4719326+03:00  [INF] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE INDEX [IX_OrderItems_ProductId] ON [OrderItems] ([ProductId]);" (0723d8ff)
+2023-09-12T22:07:18.4762425+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE INDEX [IX_Orders_UserId] ON [Orders] ([UserId]);" (0723d8ff)
+2023-09-12T22:07:18.5341793+03:00  [INF] Executed DbCommand ("55"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE UNIQUE INDEX [IX_Users_UserEmail] ON [Users] ([UserEmail]);" (0723d8ff)
+2023-09-12T22:07:18.5715869+03:00  [INF] Executed DbCommand ("35"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20230912190659_initial', N'6.0.19');" (0723d8ff)
+2023-09-12T22:07:19.1435863+03:00  [INF] Executed DbCommand ("4"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-12T22:07:19.4765329+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-12T22:07:19.9852266+03:00  [INF] Executed DbCommand ("303"ms) [Parameters=["@p0='?' (DbType = DateTime), @p1='?' (Size = 100), @p2='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p3='?' (DbType = DateTime), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p8='?' (DbType = Int32), @p9='?' (Size = 4000), @p10='?' (DbType = DateTime), @p11='?' (DbType = DateTime), @p12='?' (Size = 100), @p13='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p14='?' (DbType = DateTime), @p15='?' (Size = 4000), @p16='?' (Size = 4000), @p17='?' (Size = 4000), @p18='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p19='?' (DbType = Int32), @p20='?' (Size = 4000), @p21='?' (DbType = DateTime), @p22='?' (DbType = DateTime), @p23='?' (Size = 100), @p24='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p25='?' (DbType = DateTime), @p26='?' (Size = 4000), @p27='?' (Size = 4000), @p28='?' (Size = 4000), @p29='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p30='?' (DbType = Int32), @p31='?' (Size = 4000), @p32='?' (DbType = DateTime), @p33='?' (DbType = DateTime), @p34='?' (Size = 100), @p35='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p36='?' (DbType = DateTime), @p37='?' (Size = 4000), @p38='?' (Size = 4000), @p39='?' (Size = 4000), @p40='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p41='?' (DbType = Int32), @p42='?' (Size = 4000), @p43='?' (DbType = DateTime), @p44='?' (DbType = DateTime), @p45='?' (Size = 100), @p46='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p47='?' (DbType = DateTime), @p48='?' (Size = 4000), @p49='?' (Size = 4000), @p50='?' (Size = 4000), @p51='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p52='?' (DbType = Int32), @p53='?' (Size = 4000), @p54='?' (DbType = DateTime), @p55='?' (DbType = DateTime), @p56='?' (Size = 100), @p57='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p58='?' (DbType = DateTime), @p59='?' (Size = 4000), @p60='?' (Size = 4000), @p61='?' (Size = 4000), @p62='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p63='?' (DbType = Int32), @p64='?' (Size = 4000), @p65='?' (DbType = DateTime), @p66='?' (DbType = DateTime), @p67='?' (Size = 100), @p68='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p69='?' (DbType = DateTime), @p70='?' (Size = 4000), @p71='?' (Size = 4000), @p72='?' (Size = 4000), @p73='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p74='?' (DbType = Int32), @p75='?' (Size = 4000), @p76='?' (DbType = DateTime), @p77='?' (DbType = DateTime), @p78='?' (Size = 100), @p79='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p80='?' (DbType = DateTime), @p81='?' (Size = 4000), @p82='?' (Size = 4000), @p83='?' (Size = 4000), @p84='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p85='?' (DbType = Int32), @p86='?' (Size = 4000), @p87='?' (DbType = DateTime), @p88='?' (DbType = DateTime), @p89='?' (Size = 100), @p90='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p91='?' (DbType = DateTime), @p92='?' (Size = 4000), @p93='?' (Size = 4000), @p94='?' (Size = 4000), @p95='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p96='?' (DbType = Int32), @p97='?' (Size = 4000), @p98='?' (DbType = DateTime), @p99='?' (DbType = DateTime), @p100='?' (Size = 100), @p101='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p102='?' (DbType = DateTime), @p103='?' (Size = 4000), @p104='?' (Size = 4000), @p105='?' (Size = 4000), @p106='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p107='?' (DbType = Int32), @p108='?' (Size = 4000), @p109='?' (DbType = DateTime), @p110='?' (DbType = DateTime), @p111='?' (Size = 100), @p112='?' (DbType = DateTime), @p113='?' (Size = 4000), @p114='?' (Size = 200), @p115='?' (Size = 4000), @p116='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p117='?' (Size = 4000), @p118='?' (Size = 50), @p119='?' (Size = 4000), @p120='?' (Size = 4000), @p121='?' (Size = 4000), @p122='?' (DbType = DateTime), @p123='?' (Size = 100), @p124='?' (DbType = DateTime), @p125='?' (Size = 4000), @p126='?' (Size = 200), @p127='?' (Size = 4000), @p128='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p129='?' (Size = 4000), @p130='?' (Size = 50), @p131='?' (Size = 4000), @p132='?' (Size = 4000), @p133='?' (Size = 4000), @p134='?' (DbType = DateTime), @p135='?' (Size = 100), @p136='?' (DbType = DateTime), @p137='?' (Size = 4000), @p138='?' (Size = 200), @p139='?' (Size = 4000), @p140='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p141='?' (Size = 4000), @p142='?' (Size = 50), @p143='?' (Size = 4000), @p144='?' (Size = 4000), @p145='?' (Size = 4000), @p146='?' (DbType = DateTime), @p147='?' (Size = 100), @p148='?' (DbType = DateTime), @p149='?' (Size = 4000), @p150='?' (Size = 200), @p151='?' (Size = 4000), @p152='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p153='?' (Size = 4000), @p154='?' (Size = 50), @p155='?' (Size = 4000), @p156='?' (Size = 4000), @p157='?' (Size = 4000), @p158='?' (DbType = DateTime), @p159='?' (Size = 100), @p160='?' (DbType = DateTime), @p161='?' (Size = 4000), @p162='?' (Size = 200), @p163='?' (Size = 4000), @p164='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p165='?' (Size = 4000), @p166='?' (Size = 50), @p167='?' (Size = 4000), @p168='?' (Size = 4000), @p169='?' (Size = 4000)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+DECLARE @inserted0 TABLE ([ProductId] int, [_Position] [int]);
+MERGE [Products] USING (
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, 0),
+(@p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21, 1),
+(@p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29, @p30, @p31, @p32, 2),
+(@p33, @p34, @p35, @p36, @p37, @p38, @p39, @p40, @p41, @p42, @p43, 3),
+(@p44, @p45, @p46, @p47, @p48, @p49, @p50, @p51, @p52, @p53, @p54, 4),
+(@p55, @p56, @p57, @p58, @p59, @p60, @p61, @p62, @p63, @p64, @p65, 5),
+(@p66, @p67, @p68, @p69, @p70, @p71, @p72, @p73, @p74, @p75, @p76, 6),
+(@p77, @p78, @p79, @p80, @p81, @p82, @p83, @p84, @p85, @p86, @p87, 7),
+(@p88, @p89, @p90, @p91, @p92, @p93, @p94, @p95, @p96, @p97, @p98, 8),
+(@p99, @p100, @p101, @p102, @p103, @p104, @p105, @p106, @p107, @p108, @p109, 9)) AS i ([CreatedDate], [DeviceName], [DiscountPercentage], [ProductExpDate], [ProductImageUrl], [ProductManufacturer], [ProductName], [ProductPrice], [ProductQuantity], [ProductStatus], [UpdatedDate], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([CreatedDate], [DeviceName], [DiscountPercentage], [ProductExpDate], [ProductImageUrl], [ProductManufacturer], [ProductName], [ProductPrice], [ProductQuantity], [ProductStatus], [UpdatedDate])
+VALUES (i.[CreatedDate], i.[DeviceName], i.[DiscountPercentage], i.[ProductExpDate], i.[ProductImageUrl], i.[ProductManufacturer], i.[ProductName], i.[ProductPrice], i.[ProductQuantity], i.[ProductStatus], i.[UpdatedDate])
+OUTPUT INSERTED.[ProductId], i._Position
+INTO @inserted0;
+
+SELECT [i].[ProductId] FROM @inserted0 i
+ORDER BY [i].[_Position];
+
+DECLARE @inserted10 TABLE ([UserId] int, [_Position] [int]);
+MERGE [Users] USING (
+VALUES (@p110, @p111, @p112, @p113, @p114, @p115, @p116, @p117, @p118, @p119, @p120, @p121, 0),
+(@p122, @p123, @p124, @p125, @p126, @p127, @p128, @p129, @p130, @p131, @p132, @p133, 1),
+(@p134, @p135, @p136, @p137, @p138, @p139, @p140, @p141, @p142, @p143, @p144, @p145, 2),
+(@p146, @p147, @p148, @p149, @p150, @p151, @p152, @p153, @p154, @p155, @p156, @p157, 3),
+(@p158, @p159, @p160, @p161, @p162, @p163, @p164, @p165, @p166, @p167, @p168, @p169, 4)) AS i ([CreatedDate], [DeviceName], [UpdatedDate], [UserAddress], [UserEmail], [UserFirstName], [UserFund], [UserLastName], [UserPassword], [UserPhone], [UserStatus], [UserType], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([CreatedDate], [DeviceName], [UpdatedDate], [UserAddress], [UserEmail], [UserFirstName], [UserFund], [UserLastName], [UserPassword], [UserPhone], [UserStatus], [UserType])
+VALUES (i.[CreatedDate], i.[DeviceName], i.[UpdatedDate], i.[UserAddress], i.[UserEmail], i.[UserFirstName], i.[UserFund], i.[UserLastName], i.[UserPassword], i.[UserPhone], i.[UserStatus], i.[UserType])
+OUTPUT INSERTED.[UserId], i._Position
+INTO @inserted10;
+
+SELECT [i].[UserId] FROM @inserted10 i
+ORDER BY [i].[_Position];" (0723d8ff)
+2023-09-12T22:07:20.0723418+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Carts] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-12T22:07:20.2594802+03:00  [INF] Executed DbCommand ("136"ms) [Parameters=["@p0='?' (DbType = DateTime), @p1='?' (Size = 100), @p2='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p3='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p4='?' (DbType = Int32), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32), @p7='?' (DbType = DateTime), @p8='?' (Size = 100), @p9='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p10='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (DbType = Int32), @p14='?' (DbType = DateTime), @p15='?' (Size = 100), @p16='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p17='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p18='?' (DbType = Int32), @p19='?' (DbType = DateTime), @p20='?' (DbType = Int32), @p21='?' (DbType = DateTime), @p22='?' (Size = 100), @p23='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p24='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p25='?' (DbType = Int32), @p26='?' (DbType = DateTime), @p27='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+DECLARE @inserted0 TABLE ([CartId] int, [_Position] [int]);
+MERGE [Carts] USING (
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, 0),
+(@p7, @p8, @p9, @p10, @p11, @p12, @p13, 1),
+(@p14, @p15, @p16, @p17, @p18, @p19, @p20, 2),
+(@p21, @p22, @p23, @p24, @p25, @p26, @p27, 3)) AS i ([CreatedDate], [DeviceName], [DiscountPercentage], [ProductPrice], [ProductQuantity], [UpdatedDate], [UserId], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([CreatedDate], [DeviceName], [DiscountPercentage], [ProductPrice], [ProductQuantity], [UpdatedDate], [UserId])
+VALUES (i.[CreatedDate], i.[DeviceName], i.[DiscountPercentage], i.[ProductPrice], i.[ProductQuantity], i.[UpdatedDate], i.[UserId])
+OUTPUT INSERTED.[CartId], i._Position
+INTO @inserted0;
+
+SELECT [t].[CartId], [t].[TotalPrice] FROM [Carts] t
+INNER JOIN @inserted0 i ON ([t].[CartId] = [i].[CartId])
+ORDER BY [i].[_Position];" (0723d8ff)
+2023-09-12T22:07:20.2758275+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Orders] AS [o]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-12T22:07:20.5546526+03:00  [ERR] An error occured during migration (dd67de31)
+System.Text.Json.JsonException: The JSON value could not be converted to System.Guid. Path: $[0].OrderNo | LineNumber: 4 | BytePositionInLine: 40.
+ ---> System.FormatException: The JSON value is not in a supported Guid format.
+   at System.Text.Json.ThrowHelper.ThrowFormatException(DataType dataType)
+   at System.Text.Json.Serialization.Converters.GuidConverter.Read(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo`1.ReadJsonAndSetMember(Object obj, ReadStack& state, Utf8JsonReader& reader)
+   at System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, TCollection& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, Utf8JsonReader& reader, Exception ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at Persistence.DataSeeding.ApiProjectDbContextSeed.SeedAsync(ApiProjectDBContext context) in D:\Programming\User 1\source\repos\.Net API\E-CommerceApp\Persistence\DataSeeding\ApiProjectDbContextSeed.cs:line 51
+   at Program.<Main>$(String[] args) in D:\Programming\User 1\source\repos\.Net API\E-CommerceApp\API\Program.cs:line 53
+2023-09-12T22:07:21.5614800+03:00  [INF] Now listening on: "https://localhost:7235" (d826f4b8)
+2023-09-12T22:07:21.5636399+03:00  [INF] Now listening on: "http://localhost:5091" (d826f4b8)
+2023-09-12T22:07:21.5663581+03:00  [INF] Application started. Press Ctrl+C to shut down. (dcaefe54)
+2023-09-12T22:07:21.5704230+03:00  [INF] Hosting environment: "Development" (c3307c92)
+2023-09-12T22:07:21.5727563+03:00  [INF] Content root path: "D:\Programming\User 1\source\repos\.Net API\E-CommerceApp\API\" (b5d60022)

@@ -1,0 +1,49 @@
+2024-08-21T21:49:49.4773566+03:00  [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-21T21:49:50.8552115+03:00  [INF] Executed DbCommand ("93"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-21T21:49:51.0227370+03:00  [INF] Executed DbCommand ("85"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-21T21:49:51.0422186+03:00  [INF] Executed DbCommand ("3"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-21T21:49:51.0763824+03:00  [INF] Executed DbCommand ("3"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-21T21:49:51.1272620+03:00  [INF] Executed DbCommand ("13"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];" (0723d8ff)
+2024-08-21T21:49:51.1833907+03:00  [INF] No migrations were applied. The database is already up to date. (503cba9d)
+2024-08-21T21:49:51.7769072+03:00  [INF] Executed DbCommand ("5"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2024-08-21T21:49:52.4349333+03:00  [INF] Executed DbCommand ("112"ms) [Parameters=["@p0='?' (DbType = DateTime), @p1='?' (Size = 100), @p2='?' (Size = 8000) (DbType = Binary), @p3='?' (Size = 4000), @p4='?' (Precision = 18) (Scale = 3) (DbType = Decimal), @p5='?' (Size = 200), @p6='?' (DbType = DateTime), @p7='?' (DbType = DateTime), @p8='?' (Size = 100), @p9='?' (Size = 8000) (DbType = Binary), @p10='?' (Size = 4000), @p11='?' (Precision = 18) (Scale = 3) (DbType = Decimal), @p12='?' (Size = 200), @p13='?' (DbType = DateTime), @p14='?' (DbType = DateTime), @p15='?' (Size = 100), @p16='?' (Size = 8000) (DbType = Binary), @p17='?' (Size = 4000), @p18='?' (Precision = 18) (Scale = 3) (DbType = Decimal), @p19='?' (Size = 200), @p20='?' (DbType = DateTime), @p21='?' (DbType = DateTime), @p22='?' (Size = 100), @p23='?' (Size = 8000) (DbType = Binary), @p24='?' (Size = 4000), @p25='?' (Precision = 18) (Scale = 3) (DbType = Decimal), @p26='?' (Size = 200), @p27='?' (DbType = DateTime)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+DECLARE @inserted0 TABLE ([ProductId] int, [_Position] [int]);
+MERGE [Products] USING (
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, 0),
+(@p7, @p8, @p9, @p10, @p11, @p12, @p13, 1),
+(@p14, @p15, @p16, @p17, @p18, @p19, @p20, 2),
+(@p21, @p22, @p23, @p24, @p25, @p26, @p27, 3)) AS i ([CreatedDate], [DeviceName], [ImageData], [ImageMimeType], [Price], [ProductName], [UpdatedDate], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([CreatedDate], [DeviceName], [ImageData], [ImageMimeType], [Price], [ProductName], [UpdatedDate])
+VALUES (i.[CreatedDate], i.[DeviceName], i.[ImageData], i.[ImageMimeType], i.[Price], i.[ProductName], i.[UpdatedDate])
+OUTPUT INSERTED.[ProductId], i._Position
+INTO @inserted0;
+
+SELECT [i].[ProductId] FROM @inserted0 i
+ORDER BY [i].[_Position];" (0723d8ff)
+2024-08-21T21:49:52.8116110+03:00  [FTL] Application startup exception (6c57a5ba)
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Span`1& arguments, Signature sig, Boolean constructor, Boolean wrapExceptions)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.<>c__DisplayClass5_0.<UseMiddleware>b__0(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.<ConfigureApplication>b__27_0(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)

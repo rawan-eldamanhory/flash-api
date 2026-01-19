@@ -1,0 +1,3 @@
+User name : string
+Password  : String@1
+Email     : user@example.com

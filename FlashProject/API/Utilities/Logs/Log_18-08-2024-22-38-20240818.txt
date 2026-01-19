@@ -1,0 +1,94 @@
+2024-08-18T22:38:46.2335447+03:00  [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-18T22:38:47.1406904+03:00  [INF] Executed DbCommand ("67"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-18T22:38:47.2620433+03:00  [INF] Executed DbCommand ("57"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-18T22:38:47.2717287+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-18T22:38:47.2753754+03:00  [INF] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-18T22:38:47.3241650+03:00  [INF] Executed DbCommand ("6"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];" (0723d8ff)
+2024-08-18T22:38:47.3684670+03:00  [INF] No migrations were applied. The database is already up to date. (503cba9d)
+2024-08-18T22:38:47.8967541+03:00  [INF] Executed DbCommand ("4"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2024-08-18T22:38:48.2411968+03:00  [INF] Now listening on: "https://localhost:7235" (d826f4b8)
+2024-08-18T22:38:48.2443919+03:00  [INF] Now listening on: "http://localhost:5091" (d826f4b8)
+2024-08-18T22:38:48.2587570+03:00  [INF] Application started. Press Ctrl+C to shut down. (dcaefe54)
+2024-08-18T22:38:48.2625642+03:00  [INF] Hosting environment: "Development" (c3307c92)
+2024-08-18T22:38:48.2646220+03:00  [INF] Content root path: "D:\Work_Projects\Flash_Project(FinalVersion)\API\" (b5d60022)
+2024-08-18T22:39:15.7792576+03:00 0HN5VNLGO56F1:00000001 [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-18T22:39:16.0546309+03:00 0HN5VNLGO56F1:00000001 [INF] Executed DbCommand ("84"ms) [Parameters=["@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT COUNT(*)
+FROM (
+    SELECT [p].[ProductId], [p].[CreatedDate], [p].[Description], [p].[DeviceName], [p].[Price], [p].[ProductName], [p].[UpdatedDate]
+    FROM [Products] AS [p]
+    ORDER BY [p].[ProductName]
+    OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+) AS [t]" (0723d8ff)
+2024-08-18T22:39:16.1847304+03:00 0HN5VNLGO56F1:00000001 [INF] Executed DbCommand ("6"ms) [Parameters=["@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT [p].[ProductId], [p].[CreatedDate], [p].[Description], [p].[DeviceName], [p].[Price], [p].[ProductName], [p].[UpdatedDate]
+FROM [Products] AS [p]
+ORDER BY [p].[ProductName]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY" (0723d8ff)
+2024-08-18T22:39:29.7843218+03:00 0HN5VNLGO56F3:00000001 [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-18T22:39:29.8872574+03:00 0HN5VNLGO56F3:00000001 [INF] Executed DbCommand ("4"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]
+        WHERE [p].[ProductId] = @__id_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2024-08-18T22:39:36.3576653+03:00 0HN5VNLGO56F5:00000001 [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-18T22:39:36.3725255+03:00 0HN5VNLGO56F5:00000001 [INF] Executed DbCommand ("4"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]
+        WHERE [p].[ProductId] = @__id_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2024-08-18T22:39:36.4540658+03:00 0HN5VNLGO56F5:00000001 [INF] Executed DbCommand ("3"ms) [Parameters=["@__p_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [p].[ProductId], [p].[CreatedDate], [p].[Description], [p].[DeviceName], [p].[Price], [p].[ProductName], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE [p].[ProductId] = @__p_0" (0723d8ff)
+2024-08-18T22:40:22.9712283+03:00 0HN5VNLGO56F7:00000001 [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-18T22:40:23.2825386+03:00 0HN5VNLGO56F7:00000001 [INF] Executed DbCommand ("48"ms) [Parameters=["@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (Size = 100), @p3='?' (Precision = 18) (Scale = 3) (DbType = Decimal), @p4='?' (Size = 200), @p5='?' (DbType = DateTime)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+INSERT INTO [Products] ([CreatedDate], [Description], [DeviceName], [Price], [ProductName], [UpdatedDate])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT [ProductId]
+FROM [Products]
+WHERE @@ROWCOUNT = 1 AND [ProductId] = scope_identity();" (0723d8ff)
+2024-08-18T22:42:42.2669580+03:00 0HN5VNLGO56FB:00000001 [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-18T22:42:42.2784950+03:00 0HN5VNLGO56FB:00000001 [INF] Executed DbCommand ("4"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]
+        WHERE [p].[ProductId] = @__id_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2024-08-18T22:42:42.3108726+03:00 0HN5VNLGO56FB:00000001 [INF] Executed DbCommand ("11"ms) [Parameters=["@p6='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (Size = 100), @p3='?' (Precision = 18) (Scale = 3) (DbType = Decimal), @p4='?' (Size = 200), @p5='?' (DbType = DateTime)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+UPDATE [Products] SET [CreatedDate] = @p0, [Description] = @p1, [DeviceName] = @p2, [Price] = @p3, [ProductName] = @p4, [UpdatedDate] = @p5
+WHERE [ProductId] = @p6;
+SELECT @@ROWCOUNT;" (0723d8ff)
+2024-08-18T22:42:52.1066758+03:00 0HN5VNLGO56FD:00000001 [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-18T22:42:52.1298772+03:00 0HN5VNLGO56FD:00000001 [INF] Executed DbCommand ("3"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(2) [p].[ProductId], [p].[CreatedDate], [p].[Description], [p].[DeviceName], [p].[Price], [p].[ProductName], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE [p].[ProductId] = @__id_0" (0723d8ff)
+2024-08-18T22:42:52.1628471+03:00 0HN5VNLGO56FD:00000001 [INF] Executed DbCommand ("5"ms) [Parameters=["@p0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+DELETE FROM [Products]
+WHERE [ProductId] = @p0;
+SELECT @@ROWCOUNT;" (0723d8ff)

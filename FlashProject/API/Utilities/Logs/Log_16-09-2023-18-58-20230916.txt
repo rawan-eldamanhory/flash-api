@@ -1,0 +1,141 @@
+2023-09-16T18:58:32.8498246+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.8569181+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.8592366+03:00  [WRN] No store type was specified for the decimal property '"TotalPrice"' on entity type '"Cart"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.8626145+03:00  [WRN] No store type was specified for the decimal property '"OrderTotal"' on entity type '"Order"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.8651526+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.9032094+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.9070814+03:00  [WRN] No store type was specified for the decimal property '"TotalPrice"' on entity type '"OrderItem"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.9100686+03:00  [WRN] No store type was specified for the decimal property '"DiscountPercentage"' on entity type '"Product"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.9128504+03:00  [WRN] No store type was specified for the decimal property '"ProductPrice"' on entity type '"Product"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:32.9479305+03:00  [WRN] No store type was specified for the decimal property '"UserFund"' on entity type '"User"'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. (fff75eb8)
+2023-09-16T18:58:33.1756948+03:00  [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T18:58:34.1397334+03:00  [INF] Executed DbCommand ("85"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2023-09-16T18:58:34.2698781+03:00  [INF] Executed DbCommand ("73"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2023-09-16T18:58:34.2838846+03:00  [INF] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2023-09-16T18:58:34.2899414+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2023-09-16T18:58:34.3359987+03:00  [INF] Executed DbCommand ("9"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];" (0723d8ff)
+2023-09-16T18:58:34.3875046+03:00  [INF] No migrations were applied. The database is already up to date. (503cba9d)
+2023-09-16T18:58:34.9803598+03:00  [INF] Executed DbCommand ("7"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:58:34.9951706+03:00  [INF] Executed DbCommand ("3"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:58:35.0175410+03:00  [INF] Executed DbCommand ("7"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Carts] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:58:35.0255879+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Orders] AS [o]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:58:35.0328234+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [OrderItems] AS [o]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:58:35.3278249+03:00  [INF] Now listening on: "https://localhost:7235" (d826f4b8)
+2023-09-16T18:58:35.3299999+03:00  [INF] Now listening on: "http://localhost:5091" (d826f4b8)
+2023-09-16T18:58:35.3445151+03:00  [INF] Application started. Press Ctrl+C to shut down. (dcaefe54)
+2023-09-16T18:58:35.3498527+03:00  [INF] Hosting environment: "Development" (c3307c92)
+2023-09-16T18:58:35.3527553+03:00  [INF] Content root path: "D:\Programming\User 1\source\repos\.Net API\E-CommerceApp\API\" (b5d60022)
+2023-09-16T18:59:00.0746977+03:00 0HMTMPN4DFN9M:00000001 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T18:59:00.3892538+03:00 0HMTMPN4DFN9M:00000001 [INF] Executed DbCommand ("85"ms) [Parameters=["@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT COUNT(*)
+FROM (
+    SELECT [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+    FROM [Products] AS [p]
+    ORDER BY [p].[ProductName]
+    OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+) AS [t]" (0723d8ff)
+2023-09-16T18:59:00.4810997+03:00 0HMTMPN4DFN9M:00000001 [INF] Executed DbCommand ("7"ms) [Parameters=["@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+FROM [Products] AS [p]
+ORDER BY [p].[ProductName]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY" (0723d8ff)
+2023-09-16T18:59:25.0668023+03:00 0HMTMPN4DFN9N:00000001 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T18:59:25.1433392+03:00 0HMTMPN4DFN9N:00000001 [INF] Executed DbCommand ("4"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]
+        WHERE [p].[ProductId] = @__id_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:59:25.2118404+03:00 0HMTMPN4DFN9N:00000001 [INF] Executed DbCommand ("3"ms) [Parameters=["@__p_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE [p].[ProductId] = @__p_0" (0723d8ff)
+2023-09-16T18:59:32.9012662+03:00 0HMTMPN4DFN9O:00000001 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T18:59:32.9144378+03:00 0HMTMPN4DFN9O:00000001 [INF] Executed DbCommand ("3"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]
+        WHERE [p].[ProductId] = @__id_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:59:32.9226617+03:00 0HMTMPN4DFN9O:00000001 [INF] Executed DbCommand ("2"ms) [Parameters=["@__p_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE [p].[ProductId] = @__p_0" (0723d8ff)
+2023-09-16T18:59:41.4515026+03:00 0HMTMPN4DFN9O:00000003 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T18:59:41.4816533+03:00 0HMTMPN4DFN9O:00000003 [INF] Executed DbCommand ("24"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]
+        WHERE [p].[ProductId] = @__id_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:59:49.0720858+03:00 0HMTMPN4DFN9P:00000001 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T18:59:49.0812867+03:00 0HMTMPN4DFN9P:00000001 [INF] Executed DbCommand ("4"ms) [Parameters=["@__id_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]
+        WHERE [p].[ProductId] = @__id_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2023-09-16T18:59:49.0910356+03:00 0HMTMPN4DFN9P:00000001 [INF] Executed DbCommand ("3"ms) [Parameters=["@__p_0='?' (DbType = Int32)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE [p].[ProductId] = @__p_0" (0723d8ff)
+2023-09-16T19:00:46.4829127+03:00 0HMTMPN4DFN9S:00000001 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T19:00:46.5792384+03:00 0HMTMPN4DFN9S:00000001 [INF] Executed DbCommand ("5"ms) [Parameters=["@__productName_0='?' (Size = 4000), @__productManufacturer_1='?' (Size = 4000)"], CommandType='Text', CommandTimeout='30']"
+""SELECT [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE ((@__productName_0 LIKE N'') OR (CHARINDEX(@__productName_0, [p].[ProductName]) > 0)) AND ((@__productManufacturer_1 LIKE N'') OR (CHARINDEX(@__productManufacturer_1, [p].[ProductManufacturer]) > 0))" (0723d8ff)
+2023-09-16T19:00:53.1050122+03:00 0HMTMPN4DFN9T:00000001 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T19:00:53.1124160+03:00 0HMTMPN4DFN9T:00000001 [INF] Executed DbCommand ("3"ms) [Parameters=["@__productName_0='?' (Size = 4000), @__productManufacturer_1='?' (Size = 4000)"], CommandType='Text', CommandTimeout='30']"
+""SELECT [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE ((@__productName_0 LIKE N'') OR (CHARINDEX(@__productName_0, [p].[ProductName]) > 0)) AND ((@__productManufacturer_1 LIKE N'') OR (CHARINDEX(@__productManufacturer_1, [p].[ProductManufacturer]) > 0))" (0723d8ff)
+2023-09-16T19:00:59.6214499+03:00 0HMTMPN4DFN9T:00000003 [INF] Entity Framework Core "6.0.19" initialized '"ApiProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2023-09-16T19:00:59.6526012+03:00 0HMTMPN4DFN9T:00000003 [INF] Executed DbCommand ("25"ms) [Parameters=["@__productName_0='?' (Size = 4000), @__productManufacturer_1='?' (Size = 4000)"], CommandType='Text', CommandTimeout='30']"
+""SELECT [p].[ProductId], [p].[CreatedDate], [p].[DeviceName], [p].[DiscountPercentage], [p].[ProductExpDate], [p].[ProductImageUrl], [p].[ProductManufacturer], [p].[ProductName], [p].[ProductPrice], [p].[ProductQuantity], [p].[ProductStatus], [p].[UpdatedDate]
+FROM [Products] AS [p]
+WHERE ((@__productName_0 LIKE N'') OR (CHARINDEX(@__productName_0, [p].[ProductName]) > 0)) AND ((@__productManufacturer_1 LIKE N'') OR (CHARINDEX(@__productManufacturer_1, [p].[ProductManufacturer]) > 0))" (0723d8ff)

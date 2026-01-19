@@ -1,0 +1,42 @@
+2024-08-16T19:08:34.8797299+03:00  [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-16T19:08:35.6243072+03:00  [INF] Executed DbCommand ("64"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-16T19:08:35.7289821+03:00  [INF] Executed DbCommand ("54"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-16T19:08:35.7424138+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-16T19:08:35.7759535+03:00  [INF] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-16T19:08:35.8205847+03:00  [INF] Executed DbCommand ("14"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];" (0723d8ff)
+2024-08-16T19:08:35.8737677+03:00  [INF] No migrations were applied. The database is already up to date. (503cba9d)
+2024-08-16T19:08:36.2743852+03:00  [INF] Executed DbCommand ("3"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2024-08-16T19:08:36.5122079+03:00  [INF] Now listening on: "https://localhost:7235" (d826f4b8)
+2024-08-16T19:08:36.5142887+03:00  [INF] Now listening on: "http://localhost:5091" (d826f4b8)
+2024-08-16T19:08:36.5253139+03:00  [INF] Application started. Press Ctrl+C to shut down. (dcaefe54)
+2024-08-16T19:08:36.5289420+03:00  [INF] Hosting environment: "Development" (c3307c92)
+2024-08-16T19:08:36.5312358+03:00  [INF] Content root path: "D:\TestPay\Flash_Project\API\" (b5d60022)
+2024-08-16T19:09:17.0208385+03:00 0HN5U1MNLP1G9:00000001 [ERR] Error in Success endpoint (2a936d65)
+PayPal.PayPalException: One or more errors occurred. (The remote server returned an error: (400) Bad Request.)
+ ---> System.AggregateException: One or more errors occurred. (The remote server returned an error: (400) Bad Request.)
+ ---> PayPal.HttpException: The remote server returned an error: (400) Bad Request.
+   at PayPal.Api.HttpConnection.Execute(String payLoad, HttpWebRequest httpRequest)
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at System.Threading.Tasks.Task`1.get_Result()
+   at PayPal.Api.PayPalResource.ConfigureAndExecute[T](APIContext apiContext, HttpMethod httpMethod, String resource, String payload, String endpoint, Boolean setAuthorizationHeader)
+   --- End of inner exception stack trace ---
+   at PayPal.Api.PayPalResource.ConfigureAndExecute[T](APIContext apiContext, HttpMethod httpMethod, String resource, String payload, String endpoint, Boolean setAuthorizationHeader)
+   at PayPal.Api.Payment.Execute(APIContext apiContext, String paymentId, PaymentExecution paymentExecution)
+   at PayPal.Api.Payment.Execute(APIContext apiContext, PaymentExecution paymentExecution)
+   at Infrastructure.AppServices.Payment.PayPalService.ExecutePaymentAsync(String paymentId, String payerId) in D:\TestPay\Flash_Project\Infrastructure\AppServices\Payment\PayPalService.cs:line 176
+   at API.Controllers.PaymentController.Success(String paymentId, String payerId) in D:\TestPay\Flash_Project\API\Controllers\PaymentController.cs:line 84

@@ -1,0 +1,26 @@
+2024-08-16T17:44:48.6907688+03:00  [INF] Entity Framework Core "6.0.19" initialized '"FlashProjectDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.19"' with options: "None" (d2805559)
+2024-08-16T17:44:49.1975917+03:00  [INF] Executed DbCommand ("52"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-16T17:44:49.2892966+03:00  [INF] Executed DbCommand ("49"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-16T17:44:49.3020451+03:00  [INF] Executed DbCommand ("2"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1" (0723d8ff)
+2024-08-16T17:44:49.3062918+03:00  [INF] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT OBJECT_ID(N'[__EFMigrationsHistory]');" (0723d8ff)
+2024-08-16T17:44:49.3588695+03:00  [INF] Executed DbCommand ("14"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];" (0723d8ff)
+2024-08-16T17:44:49.3955821+03:00  [INF] No migrations were applied. The database is already up to date. (503cba9d)
+2024-08-16T17:44:49.7528725+03:00  [INF] Executed DbCommand ("3"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END" (0723d8ff)
+2024-08-16T17:44:49.9625633+03:00  [INF] Now listening on: "https://localhost:7235" (d826f4b8)
+2024-08-16T17:44:49.9649391+03:00  [INF] Now listening on: "http://localhost:5091" (d826f4b8)
+2024-08-16T17:44:49.9749792+03:00  [INF] Application started. Press Ctrl+C to shut down. (dcaefe54)
+2024-08-16T17:44:49.9789118+03:00  [INF] Hosting environment: "Development" (c3307c92)
+2024-08-16T17:44:49.9810287+03:00  [INF] Content root path: "D:\TestPay\Flash_Project\API\" (b5d60022)
